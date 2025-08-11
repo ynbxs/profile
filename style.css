@@ -1,0 +1,123 @@
+body {
+
+  background-color: #FFEAEA;
+  font-family: "roboto", sans-serif;
+  font-size: 16px;
+  color: #333;
+  margin: 0;
+
+}
+
+.box {
+background-color: #FFEAEA; /* light pink from palette */
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.profile-pic {
+  width: 150px;        /* same width */
+  height: 150px;       /* and height to make it a square */
+  border-radius: 50%;  /* makes it round */
+  object-fit: cover;   /* keeps image from stretching */
+  border: 3px #748DAE;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+h1, h2 {
+  color: #748DAE ;
+
+}
+
+ul {
+  color: #9ECAD6;
+  list-style: none;          /* remove bullets */
+  padding: 0;                /* remove default padding */
+  margin: 0;                 /* remove default margin */
+  display: flex;             /* arrange items side-by-side */
+  justify-content: center;   /* center horizontally */
+  gap: 15px;                 /* space between skills */
+
+}
+
+ul li {
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* add hover effect for each skill */
+ul li:hover {
+  color: white;
+  background-color: #748DAE;  /* same blue as your buttons */
+  border-radius: 50%;         /* make it round on hover */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+p {
+  color: #9ECAD6;
+
+}
+
+a {
+  color: #e3a6a6 ;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.btn {
+  display: inline-block;
+  font-size: 24px;
+  color: #748DAE; /* medium blue from palette */
+  margin: 0 10px;
+  transition: all 0.3s ease; /* smooth animation */
+}
+
+
+.btn:hover {
+  color: white;               /* change icon color on hover */
+  background-color: #748DAE;  /* medium blue background */
+  padding: 8px;               /* add padding to make it a circle */
+  border-radius: 50%;         /* make it round */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* add shadow */
+}
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+  .box {
+    padding: 15px;
+  }
+
+  .profile-pic {
+    width: 100px; /* smaller profile picture */
+    height: 100px;
+  }
+
+  ul {
+    flex-direction: column; /* stack skills vertically */
+    gap: 8px;
+  }
+}
+
+/* 📱💻 Tablet adjustments */
+@media (min-width: 501px) and (max-width: 768px) {
+  .box {
+    padding: 18px;
+  }
+
+.profile-pic {
+    width: 120px; /* medium profile picture */
+    height: 120px;
+  }
+
+  ul {
+    justify-content: space-evenly; /* spread skills evenly */
+    gap: 12px;
+  }
+}
